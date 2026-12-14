@@ -118,6 +118,10 @@
         à insérer le résultat dans le champ sélectionné ou à le
         copier dans le presse-papiers, ainsi qu’à appliquer vos
         préférences de langue, de ponctuation et d’affichage.
+        <br><br>
+        Les informations techniques servent également à assurer
+        le fonctionnement de l’application et la continuité de
+        la bulle flottante.
       </p>
     </section>
 
@@ -132,6 +136,11 @@
         Une fois ce modèle installé, la reconnaissance vocale ne
         nécessite pas de connexion à un serveur de transcription.
         Le traitement audio de la dictée est effectué sur l’appareil.
+        <br><br>
+        Le microphone est utilisé uniquement pendant les sessions
+        de dictée. Le maintien de la bulle flottante en arrière-plan
+        n’entraîne pas, à lui seul, l’activation du microphone
+        ni un enregistrement permanent du son.
       </p>
     </section>
 
@@ -174,19 +183,48 @@
       <h2>7. Autorisations Android</h2>
 
       <p>
-        Microphone : utilisé pour capter la parole pendant les
-        sessions de dictée.
+        <strong>Microphone :</strong> utilisé pour capter la parole
+        pendant les sessions de dictée.
         <br><br>
-        Accessibilité : le service « Vocilis – bulle et saisie »
-        est facultatif. Si vous l’activez, il permet notamment de
-        détecter un champ de texte et d’y insérer le résultat de
-        la dictée. Pour réaliser cette insertion, le service peut
-        accéder temporairement au contenu du champ ciblé.
-        Il n’est pas nécessaire à l’utilisation générale du
-        clavier vocal.
+        <strong>Accessibilité :</strong> le service
+        « Vocilis – bulle et saisie » est facultatif.
+        Son activation permet à Vocilis d’afficher la bulle
+        flottante par-dessus les autres applications, de détecter
+        le champ de saisie actif et d’y insérer le résultat
+        de la dictée.
         <br><br>
-        Superposition : autorisation conservée pour la compatibilité
-        des fonctions flottantes.
+        Pour réaliser cette insertion, le service peut accéder
+        temporairement au contenu du champ ciblé, notamment pour
+        conserver le texte déjà présent. Ce traitement est réalisé
+        localement sur l’appareil, sans transmission à un serveur
+        par Vocilis.
+        <br><br>
+        Le service d’accessibilité est uniquement nécessaire
+        au fonctionnement de la bulle flottante. Le clavier
+        vocal, la dictée intégrée à Vocilis et la reconnaissance
+        vocale ouverte depuis d’autres applications peuvent
+        fonctionner sans cette autorisation.
+        <br><br>
+        <strong>Superposition :</strong> autorisation conservée
+        pour la compatibilité des fonctions flottantes.
+        <br><br>
+        <strong>Service au premier plan :</strong> utilisé pour
+        favoriser le maintien du processus vocal lorsque la
+        bulle flottante est activée, y compris lorsque
+        l’interface principale de Vocilis est fermée.
+        Ce service ne réalise aucun enregistrement audio permanent.
+        <br><br>
+        <strong>Notifications :</strong> utilisées pour informer
+        l’utilisateur du maintien de la bulle flottante et lui
+        permettre de la désactiver directement depuis une
+        notification Android. L’affichage de cette notification
+        dépend de la version d’Android et des autorisations
+        accordées.
+        <br><br>
+        Le service de maintien est destiné à s’arrêter lorsque
+        la bulle ou le service d’accessibilité est désactivé.
+        L’utilisateur peut gérer les autorisations accordées
+        depuis les réglages Android.
       </p>
     </section>
 
@@ -251,6 +289,14 @@
       <p>
         Le traitement local de la reconnaissance vocale limite
         les transmissions nécessaires à cette fonction.
+        <br><br>
+        Les communications internes entre l’interface de Vocilis
+        et son processus vocal utilisent les mécanismes de
+        communication internes d’Android et sont destinées
+        à rester privées à l’application.
+        <br><br>
+        L’intégrité du modèle vocal téléchargé est vérifiée
+        avant son utilisation.
         <br><br>
         Toutefois, aucun appareil ni logiciel ne peut garantir
         une sécurité absolue. Il est recommandé de maintenir
